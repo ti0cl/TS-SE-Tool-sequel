@@ -606,10 +606,7 @@ namespace TS_SE_Tool
 
             if (File.Exists(SiiSavePath))
             {
-<<<<<<< HEAD
-=======
                 SaveFileFormat = GetSaveFileFormat(SiiSavePath).saveFileFormat;
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
                 string dbPath = "dbs/" + GameType + "." + Path.GetFileName(Globals.SelectedProfilePath) + ".sdf";
                 DBconnection = new SqlCeConnection("Data Source = " + dbPath);
 
@@ -648,10 +645,7 @@ namespace TS_SE_Tool
             //=== End Profile Info
 
             //=== Save info
-<<<<<<< HEAD
-=======
             InfoFileFormat = GetSaveFileFormat(SiiInfoPath).saveFileFormat;
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
             resulCheck = preProcessFile(SiiInfoPath, "Info file");
 
             if (resulCheck.valid)
@@ -981,10 +975,7 @@ namespace TS_SE_Tool
             else
             {
                 //Prepare
-<<<<<<< HEAD
-=======
                 ApplyAccountMoneyFromTextBox();
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
                 PrepareEvents();
 
                 PrepareGarages();
@@ -1016,24 +1007,12 @@ namespace TS_SE_Tool
 
                 //Write Info data
                 if (MainSaveFileInfoData.isEdited)
-<<<<<<< HEAD
-                    using (StreamWriter writer = new StreamWriter(SiiInfoPath, false))
-                    {
-                        writer.Write(MainSaveFileInfoData.PrintOut());
-                    }
-
-                //Write Save data
-                using (StreamWriter writer = new StreamWriter(SiiSavePath, false))
-                {
-                    writer.Write(SiiNunitData.PrintOut(MainSaveFileInfoData.Version));
-                }
-=======
                 {
                     string infoText = MainSaveFileInfoData.PrintOut();
                     if (InfoFileFormat == 2)
                         File.WriteAllBytes(SiiInfoPath, EncodeScsC(Encoding.UTF8.GetBytes(infoText), File.ReadAllBytes(SiiInfoPath)));
                     else if (InfoFileFormat == 1)
-                        File.WriteAllText(SiiInfoPath, infoText, Encoding.UTF8);
+                        File.WriteAllText(SiiInfoPath, infoText, new UTF8Encoding(false));
                     else
                         throw new InvalidDataException("Unsupported info.sii format: " + InfoFileFormat);
                 }
@@ -1043,10 +1022,9 @@ namespace TS_SE_Tool
                 if (SaveFileFormat == 2)
                     File.WriteAllBytes(SiiSavePath, EncodeScsC(Encoding.UTF8.GetBytes(saveText), File.ReadAllBytes(SiiSavePath)));
                 else if (SaveFileFormat == 1)
-                    File.WriteAllText(SiiSavePath, saveText, Encoding.UTF8);
+                    File.WriteAllText(SiiSavePath, saveText, new UTF8Encoding(false)); // UTF-8 without BOM, the game does not expect a BOM
                 else
                     throw new InvalidDataException("Unsupported game.sii format: " + SaveFileFormat);
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
 
                 UpdateStatusBarMessage.ShowStatusMessage(SMStatus.Info, "message_file_saved");                
             }

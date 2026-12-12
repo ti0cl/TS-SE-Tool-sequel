@@ -18,12 +18,9 @@ using System.Windows.Forms;
 using System.IO;
 using System.Text;
 using System.Runtime.InteropServices;
-<<<<<<< HEAD
-=======
 using System.Security.Cryptography;
 using ICSharpCode.SharpZipLib.Zip.Compression;
 using ICSharpCode.SharpZipLib.Zip.Compression.Streams;
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
 using TS_SE_Tool.Utilities;
 
 namespace TS_SE_Tool
@@ -167,8 +164,6 @@ namespace TS_SE_Tool
             return (saveFileFormat, fileDataInBytes);
         }
 
-<<<<<<< HEAD
-=======
         private byte[] EncodeScsC(byte[] plainData, byte[] originalFileData)
         {
             const int headerSize = 56;
@@ -221,7 +216,6 @@ namespace TS_SE_Tool
             return result;
         }
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
         //SII decrypt
         [DllImport(@"libs/SII_Decrypt.dll", EntryPoint = "GetFileFormat")]
         public static extern Int32 SIIGetFileFormat(string FilePath);

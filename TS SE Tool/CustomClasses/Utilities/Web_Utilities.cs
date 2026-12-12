@@ -1,9 +1,6 @@
 ﻿/*
    Copyright 2016-2022 LIPtoH <liptoh.codebase@gmail.com>
-<<<<<<< HEAD
-=======
    Copyright 2026-2026 T0CL <conntto.ti0cl@gmail.com>
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
 
    Licensed under the Apache License, Version 2.0 (the "License");
    you may not use this file except in compliance with the License.
@@ -56,17 +53,10 @@ namespace TS_SE_Tool.Utilities
 
         internal string linkSCSforum = "https://forum.scssoft.com/viewtopic.php?f=34&t=266092";
         internal string linkTMPforum = "https://forum.truckersmp.com/index.php?/topic/79561-ts-saveeditor-tool";
-<<<<<<< HEAD
-        internal string linkGithub = "https://github.com/LIPtoH/TS-SE-Tool";
-
-        internal string linkGithubReleases = "https://github.com/LIPtoH/TS-SE-Tool/releases";
-        internal string linkGithubReleasesLatest = "https://github.com/LIPtoH/TS-SE-Tool/releases/latest";
-=======
         internal string linkGithub = "https://github.com/ti0cl/-TS-SE-Tool-sequel";
 
         internal string linkGithubReleases = "https://github.com/ti0cl/-TS-SE-Tool-sequel/releases";
         internal string linkGithubReleasesLatest = "https://github.com/ti0cl/-TS-SE-Tool-sequel/releases/latest";
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
 
         private static System.Timers.Timer aTimer;
         private static byte atimerCounter = 0;

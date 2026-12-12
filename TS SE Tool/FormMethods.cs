@@ -39,13 +39,9 @@ namespace TS_SE_Tool
     {
         internal static void fmRemoveWritenBlock(string _input)
         {
-<<<<<<< HEAD
-            Application.OpenForms.OfType<FormMain>().Single().SiiNunitData.NamelessControlList.Remove(_input);
-=======
             FormMain mainForm = Application.OpenForms.OfType<FormMain>().FirstOrDefault();
             if (mainForm != null && mainForm.SiiNunitData != null)
                 mainForm.SiiNunitData.NamelessControlList.Remove(_input);
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
         }
     }
 
@@ -173,17 +169,10 @@ namespace TS_SE_Tool
 
                 ProgSettingsV.ProgramVersion = Assembly.GetExecutingAssembly().GetName().Version.ToString();
 
-<<<<<<< HEAD
-                SupportedSavefileVersionETS2 = new int[] { 61, 74 }; //Supported save version
-                SupportedGameVersionETS2 = "1.43.x - 1.49.x"; //Last game version Tested on
-                //SupportedSavefileVersionATS;
-                SupportedGameVersionATS = "1.43.x - 1.49.x"; //Last game version Tested on
-=======
                 SupportedSavefileVersionETS2 = new int[] { 61, ushort.MaxValue }; //Supported save version range
                 SupportedGameVersionETS2 = "1.43.x - 1.60.x"; //Last game version tested on
                 //SupportedSavefileVersionATS;
                 SupportedGameVersionATS = "1.43.x - 1.60.x"; //Last game version tested on
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
 
                 comboBoxRootFolders.FlatStyle =
                 comboBoxProfiles.FlatStyle =

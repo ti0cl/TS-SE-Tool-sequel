@@ -108,11 +108,8 @@ namespace TS_SE_Tool
         private SqlCeConnection DBconnection;//Program
 
         private DateTime LastModifiedTimestamp; //+
-<<<<<<< HEAD
-=======
         private sbyte SaveFileFormat = -1;
         private sbyte InfoFileFormat = -1;
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
 
         internal Save.Items.SiiNunit SiiNunitData;
 

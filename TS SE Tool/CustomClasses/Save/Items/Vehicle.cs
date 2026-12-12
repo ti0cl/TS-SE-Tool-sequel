@@ -75,13 +75,10 @@ namespace TS_SE_Tool.Save.Items
 
         internal SCS_Float trip_time { get; set; } = 0;
 
-<<<<<<< HEAD
-=======
         internal SCS_Float trip_recuperation_kwh { get; set; } = 0;
         internal SCS_Float trip_recuperation { get; set; } = 0;
         internal SCS_Float sliding_axle_offset { get; set; } = 0;
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
         #endregion
         internal Vehicle()
         {
@@ -331,11 +328,6 @@ namespace TS_SE_Tool.Save.Items
                                 trip_time = dataLine;
                                 break;
                             }
-<<<<<<< HEAD
-                            
-                        default:
-                            {
-=======
 
                         case "trip_recuperation_kwh":
                             {
@@ -358,7 +350,6 @@ namespace TS_SE_Tool.Save.Items
                         default:
                             {
                                 UnidentifiedLines.Add(currentLine);
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
                                 IO_Utilities.ErrorLogWriter(WriteErrorMsg(tagLine, dataLine));
                                 break;
                             }
@@ -447,8 +438,6 @@ namespace TS_SE_Tool.Save.Items
                     returnSB.AppendLine(" wheels_wear_unfixable[" + i + "]: " + wheels_wear_unfixable[i].ToString());
             }
 
-<<<<<<< HEAD
-=======
             if (_version > 74)
             {
                 returnSB.AppendLine(" trip_recuperation_kwh: " + trip_recuperation_kwh.ToString());
@@ -459,7 +448,6 @@ namespace TS_SE_Tool.Save.Items
             if (UnidentifiedLines.Count > 0)
                 returnSB.AppendLine(WriteUnidentifiedLines());
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
             returnSB.AppendLine("}");
 
             returnString = returnSB.ToString();

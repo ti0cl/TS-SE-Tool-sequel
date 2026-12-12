@@ -17,11 +17,8 @@ namespace TS_SE_Tool.Save.Items
 
         internal List<string> UnidentifiedBlocks = new List<string>();
 
-<<<<<<< HEAD
-=======
         internal List<string> PlayerVehicles = new List<string>();
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
         internal List<string> NamelessControlList = new List<string>();
 
         internal List<string> NamelessIgnoreList = new List<string>();
@@ -146,15 +143,12 @@ namespace TS_SE_Tool.Save.Items
                         return new Player(_input);
                     }
 
-<<<<<<< HEAD
-=======
                 case "player_vehicles":
                     {
                         PlayerVehicles.Add(nameless);
                         return new Player_Vehicles(_input);
                     }
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
                 case "trailer":
                     {
                         return new Trailer(_input);
@@ -415,11 +409,8 @@ namespace TS_SE_Tool.Save.Items
 
             StringBuilder returnSB = new StringBuilder();
 
-<<<<<<< HEAD
-=======
             SiiNBlockCore.WrittenBlocks.Clear();
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
             //=== Remove Ignored blocks
 
             if (NamelessIgnoreList.Count > 0)
@@ -929,8 +920,6 @@ namespace TS_SE_Tool.Save.Items
 
             //v1.49
 
-<<<<<<< HEAD
-=======
             //=== Player vehicle state
 
             foreach (string item in PlayerVehicles)
@@ -938,7 +927,6 @@ namespace TS_SE_Tool.Save.Items
                 returnSB.AppendLine(((Player_Vehicles)SiiNitems[item]).PrintOut(_version, item));
             }
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
             //=== AI Drivers pool
 
             processAIDrivers(Economy.driver_pool);
@@ -974,12 +962,8 @@ namespace TS_SE_Tool.Save.Items
 
             //=== Registry
 
-<<<<<<< HEAD
-            returnSB.AppendLine(SiiNitems[Economy.registry].PrintOut(_version, Economy.registry));
-=======
             if (!string.IsNullOrEmpty(Economy.registry) && SiiNitems.ContainsKey(Economy.registry))
                 returnSB.AppendLine(SiiNitems[Economy.registry].PrintOut(_version, Economy.registry));
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
 
             //=== Bus stops
 
@@ -990,15 +974,6 @@ namespace TS_SE_Tool.Save.Items
 
             //=== Bus job Log
 
-<<<<<<< HEAD
-            Bus_job_Log Bus_job_Log = SiiNitems[Economy.bus_job_log];
-
-            returnSB.AppendLine(Bus_job_Log.PrintOut(_version, Economy.bus_job_log));
-
-            foreach (string item in Bus_job_Log.entries.Where(x => x != null && x != "null"))
-            {
-                returnSB.AppendLine(SiiNitems[item].PrintOut(_version, item));
-=======
             if (!string.IsNullOrEmpty(Economy.bus_job_log) && SiiNitems.ContainsKey(Economy.bus_job_log))
             {
                 Bus_job_Log Bus_job_Log = SiiNitems[Economy.bus_job_log];
@@ -1008,7 +983,6 @@ namespace TS_SE_Tool.Save.Items
                 {
                     returnSB.AppendLine(SiiNitems[item].PrintOut(_version, item));
                 }
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
             }
 
             //=== Unidentified blocks
@@ -1025,11 +999,7 @@ namespace TS_SE_Tool.Save.Items
                 List<string> skippedBlocks = new List<string>();
                 skippedBlocks.AddRange(NamelessControlList);
 
-<<<<<<< HEAD
-                foreach (string item in skippedBlocks.Where(x => x != null && x != "null"))
-=======
                 foreach (string item in skippedBlocks.Where(x => x != null && x != "null" && !SiiNBlockCore.WrittenBlocks.Contains(x)))
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
                 {
                     returnSB.AppendLine(SiiNitems[item].PrintOut(_version, item));
                 }

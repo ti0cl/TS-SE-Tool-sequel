@@ -66,8 +66,6 @@ namespace TS_SE_Tool.Save.Items
 
         internal int sleeping_count { get; set; } = 0;
 
-<<<<<<< HEAD
-=======
         internal string my_vehicles_mode { get; set; } = "";
         internal List<string> my_vehicles { get; set; } = new List<string>();
         internal string assigned_vehicles_mode { get; set; } = "";
@@ -78,7 +76,6 @@ namespace TS_SE_Tool.Save.Items
         internal int time_since_mandatory_break { get; set; } = 0;
         internal int on_break_time { get; set; } = 0;
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
         internal int free_roam_distance { get; set; } = 0;
 
         internal SCS_Float discovary_distance { get; set; } = 0;
@@ -316,8 +313,6 @@ namespace TS_SE_Tool.Save.Items
                                 break;
                             }
 
-<<<<<<< HEAD
-=======
                         case "my_vehicles_mode":
                             {
                                 my_vehicles_mode = dataLine;
@@ -378,7 +373,6 @@ namespace TS_SE_Tool.Save.Items
                                 break;
                             }
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
                         case "free_roam_distance":
                             {
                                 free_roam_distance = int.Parse(dataLine);
@@ -493,10 +487,7 @@ namespace TS_SE_Tool.Save.Items
 
                         default:
                             {
-<<<<<<< HEAD
-=======
                                 UnidentifiedLines.Add(currentLine);
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
                                 IO_Utilities.ErrorLogWriter(WriteErrorMsg(tagLine, dataLine));
                                 break;
                             }
@@ -563,8 +554,6 @@ namespace TS_SE_Tool.Save.Items
             returnSB.AppendLine(" selected_job: " + selected_job);
             returnSB.AppendLine(" driving_time: " + driving_time.ToString());
             returnSB.AppendLine(" sleeping_count: " + sleeping_count.ToString());
-<<<<<<< HEAD
-=======
             if (_version > 74)
             {
                 returnSB.AppendLine(" my_vehicles_mode: " + my_vehicles_mode);
@@ -579,7 +568,6 @@ namespace TS_SE_Tool.Save.Items
                 returnSB.AppendLine(" time_since_mandatory_break: " + time_since_mandatory_break.ToString());
                 returnSB.AppendLine(" on_break_time: " + on_break_time.ToString());
             }
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
             returnSB.AppendLine(" free_roam_distance: " + free_roam_distance.ToString());
             returnSB.AppendLine(" discovary_distance: " + discovary_distance.ToString());
 
@@ -621,12 +609,9 @@ namespace TS_SE_Tool.Save.Items
             for (int i = 0; i < driver_quit_warned.Count; i++)
                 returnSB.AppendLine(" driver_quit_warned[" + i + "]: " + driver_quit_warned[i].ToString().ToLower());
 
-<<<<<<< HEAD
-=======
             if (UnidentifiedLines.Count > 0)
                 returnSB.AppendLine(WriteUnidentifiedLines());
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
             returnSB.AppendLine("}");
 
             returnString = returnSB.ToString();

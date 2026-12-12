@@ -295,22 +295,11 @@ namespace TS_SE_Tool
             textBoxUserCompanyMoneyAccount.KeyPress -= textBoxMoneyAccount_KeyPress;
             textBoxUserCompanyMoneyAccount.TextChanged -= textBoxMoneyAccount_TextChanged;
 
-<<<<<<< HEAD
-            //
-            if (!Int64.TryParse(textBoxUserCompanyMoneyAccount.Text, NumberStyles.AllowThousands | NumberStyles.AllowLeadingSign, CultureInfo.CurrentCulture, out long newValue))
-                return;
-
-            SiiNunitData.Bank.money_account = (long)Math.Round(newValue / CurrencyDictConversion[Globals.CurrencyName]);
-
-            //[sign1] - [sign2] 1.234,- [sign3]
-            string newtext = "";
-=======
             ApplyAccountMoneyFromTextBox();
 
             //[sign1] - [sign2] 1.234,- [sign3]
             string newtext = "";
             long newValue = (long)Math.Floor(SiiNunitData.Bank.money_account * CurrencyDictConversion[Globals.CurrencyName]);
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
             if (CurrencyDictFormat[Globals.CurrencyName][0] != "")
                 newtext += CurrencyDictFormat[Globals.CurrencyName][0] + "-";
 
@@ -320,8 +309,6 @@ namespace TS_SE_Tool
             textBoxUserCompanyMoneyAccount.Text = newtext;
         }
 
-<<<<<<< HEAD
-=======
         private void ApplyAccountMoneyFromTextBox()
         {
             string text = textBoxUserCompanyMoneyAccount.Text;
@@ -331,7 +318,6 @@ namespace TS_SE_Tool
             SiiNunitData.Bank.money_account = (long)Math.Round(newValue / CurrencyDictConversion[Globals.CurrencyName]);
         }
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
         private void textBoxMoneyAccount_KeyPress(object sender, KeyPressEventArgs e)
         {
             TextBox textBoxAccountMoney = sender as TextBox;

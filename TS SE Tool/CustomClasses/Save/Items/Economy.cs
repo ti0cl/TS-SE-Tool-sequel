@@ -165,8 +165,6 @@ namespace TS_SE_Tool.Save.Items
         internal int trucks_bought_online { get; set; } = 0;
         internal int special_cargo_timer { get; set; } = 0;
 
-<<<<<<< HEAD
-=======
         internal int stored_online_gps_waypoints_history { get; set; } = 0;
         internal int stored_gps_waypoints_history { get; set; } = 0;
         internal string default_training_policy { get; set; } = "";
@@ -175,7 +173,6 @@ namespace TS_SE_Tool.Save.Items
         internal List<int> total_real_times_by_mode { get; set; } = new List<int>();
         internal List<int> total_game_times_by_mode { get; set; } = new List<int>();
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
         internal List<string> screen_access_list { get; set; } = new List<string>();
         internal List<string> driver_pool { get; set; } = new List<string>();
 
@@ -327,11 +324,7 @@ namespace TS_SE_Tool.Save.Items
 
                         case "game_time_initial":
                             {
-<<<<<<< HEAD
-                                game_time_initial = int.Parse(dataLine);
-=======
                                 game_time_initial = dataLine == "nil" ? 0 : int.Parse(dataLine);
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
                                 break;
                             }
 
@@ -1001,8 +994,6 @@ namespace TS_SE_Tool.Save.Items
                                 break;
                             }
 
-<<<<<<< HEAD
-=======
                         case "stored_online_gps_waypoints_history":
                             {
                                 stored_online_gps_waypoints_history = int.Parse(dataLine);
@@ -1069,7 +1060,6 @@ namespace TS_SE_Tool.Save.Items
                                 break;
                             }
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
                         case var s when s.StartsWith("screen_access_list["):
                             {
                                 screen_access_list.Add(dataLine);
@@ -1196,10 +1186,7 @@ namespace TS_SE_Tool.Save.Items
 
                         default:
                             {
-<<<<<<< HEAD
-=======
                                 UnidentifiedLines.Add(currentLine);
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
                                 IO_Utilities.ErrorLogWriter(WriteErrorMsg(tagLine, dataLine));
                                 break;
                             }
@@ -1459,8 +1446,6 @@ namespace TS_SE_Tool.Save.Items
             returnSB.AppendLine(" trucks_bought_online: " + trucks_bought_online.ToString());
             returnSB.AppendLine(" special_cargo_timer: " + special_cargo_timer.ToString());
 
-<<<<<<< HEAD
-=======
             if (_version > 74)
             {
                 returnSB.AppendLine(" stored_online_gps_waypoints_history: " + stored_online_gps_waypoints_history.ToString());
@@ -1484,7 +1469,6 @@ namespace TS_SE_Tool.Save.Items
                     returnSB.AppendLine(" total_game_times_by_mode[" + i + "]: " + total_game_times_by_mode[i].ToString());
             }
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
             returnSB.AppendLine(" screen_access_list: " + screen_access_list.Count);
             for (int i = 0; i < screen_access_list.Count; i++)
                 returnSB.AppendLine(" screen_access_list[" + i + "]: " + screen_access_list[i]);
@@ -1522,12 +1506,9 @@ namespace TS_SE_Tool.Save.Items
             returnSB.AppendLine(" bus_game_time: " + bus_game_time.ToString());
             returnSB.AppendLine(" bus_playing_time: " + bus_playing_time.ToString());
 
-<<<<<<< HEAD
-=======
             if (UnidentifiedLines.Count > 0)
                 returnSB.AppendLine(WriteUnidentifiedLines());
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
             returnSB.AppendLine("}");
 
             returnString = returnSB.ToString();

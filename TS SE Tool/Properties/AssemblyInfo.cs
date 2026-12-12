@@ -25,11 +25,7 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
 [assembly: AssemblyProduct("TS SE Tool")]
-<<<<<<< HEAD
-[assembly: AssemblyCopyright("Copyright © 2016 - 2023")]
-=======
 [assembly: AssemblyCopyright("Copyright © 2016 - 2026")]
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
@@ -51,10 +47,5 @@ using System.Runtime.InteropServices;
 // You can specify all the values or you can default the Build and Revision Numbers
 // by using the '*' as shown below:
 // [assembly: AssemblyVersion("1.0.*")]
-<<<<<<< HEAD
-[assembly: AssemblyVersion("0.3.11.0")]
-[assembly: AssemblyFileVersion("0.3.11.0")]
-=======
 [assembly: AssemblyVersion("0.3.11.1")]
 [assembly: AssemblyFileVersion("0.3.11.1")]
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac

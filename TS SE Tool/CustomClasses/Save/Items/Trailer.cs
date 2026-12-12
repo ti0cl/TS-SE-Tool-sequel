@@ -46,13 +46,10 @@ namespace TS_SE_Tool.Save.Items
         internal uint       trip_time_min       { get; set; } = 0;
         internal SCS_Float  trip_time           { get; set; } = 0;
 
-<<<<<<< HEAD
-=======
         internal SCS_Float trip_recuperation_kwh { get; set; } = 0;
         internal SCS_Float trip_recuperation { get; set; } = 0;
         internal SCS_Float sliding_axle_offset { get; set; } = 0;
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
         //v1.49
 
         internal SCS_Float trailer_body_wear_unfixable { get; set; } = 0;
@@ -229,8 +226,6 @@ namespace TS_SE_Tool.Save.Items
                                 break;
                             }
 
-<<<<<<< HEAD
-=======
                         case "trip_recuperation_kwh":
                             {
                                 trip_recuperation_kwh = dataLine;
@@ -249,15 +244,11 @@ namespace TS_SE_Tool.Save.Items
                                 break;
                             }
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
                         //v1.49
 
                         default:
                             {
-<<<<<<< HEAD
-=======
                                 UnidentifiedLines.Add(currentLine);
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
                                 IO_Utilities.ErrorLogWriter(WriteErrorMsg(tagLine, dataLine));
                                 break;
                             }
@@ -292,11 +283,7 @@ namespace TS_SE_Tool.Save.Items
             returnSB.AppendLine(" is_private: " + is_private.ToString().ToLower());
 
             returnSB.AppendLine(" trailer_body_wear: " + trailer_body_wear.ToString());
-<<<<<<< HEAD
-            
-=======
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
             if (_version >= 71)
             {
                 returnSB.AppendLine(" trailer_body_wear_unfixable: " + trailer_body_wear_unfixable.ToString());
@@ -342,8 +329,6 @@ namespace TS_SE_Tool.Save.Items
                     returnSB.AppendLine(" wheels_wear_unfixable[" + i + "]: " + wheels_wear_unfixable[i].ToString());
             }
 
-<<<<<<< HEAD
-=======
             if (_version > 74)
             {
                 returnSB.AppendLine(" trip_recuperation_kwh: " + trip_recuperation_kwh.ToString());
@@ -354,7 +339,6 @@ namespace TS_SE_Tool.Save.Items
             if (UnidentifiedLines.Count > 0)
                 returnSB.AppendLine(WriteUnidentifiedLines());
 
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
             returnSB.AppendLine("}");
 
             returnString = returnSB.ToString();

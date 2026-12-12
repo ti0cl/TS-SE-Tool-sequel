@@ -193,10 +193,7 @@
     <Compile Include="CustomClasses\Save\Items\Oversize_offer_Ctrl.cs" />
     <Compile Include="CustomClasses\Save\Items\Oversize_Route_offers.cs" />
     <Compile Include="CustomClasses\Save\Items\Player.cs" />
-<<<<<<< HEAD
-=======
     <Compile Include="CustomClasses\Save\Items\Player_Vehicles.cs" />
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
     <Compile Include="CustomClasses\Save\ItemsExtra\PlayerJob.cs" />
     <Compile Include="CustomClasses\Save\Items\Player_Job.cs" />
     <Compile Include="CustomClasses\Save\Items\Police_offence_Log.cs" />

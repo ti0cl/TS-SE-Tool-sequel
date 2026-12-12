@@ -434,12 +434,6 @@ namespace TS_SE_Tool
             comboBoxUserTruckCompanyTrucks.Enabled = !noTrucks;
 
             if (!noTrucks)
-<<<<<<< HEAD
-                comboBoxUserTruckCompanyTrucks.SelectedValue = SiiNunitData.Player.assigned_truck;
-            else
-                comboBoxUserTruckCompanyTrucks.SelectedValue = "null";
-        }
-=======
                 SelectSavedTruck();
             else
                 comboBoxUserTruckCompanyTrucks.SelectedValue = "null";
@@ -481,7 +475,6 @@ namespace TS_SE_Tool
             if (comboBoxUserTruckCompanyTrucks.Items.Count > 0)
                 comboBoxUserTruckCompanyTrucks.SelectedIndex = 0;
         }
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
         //
 
         private void UpdateTruckPanelDetails()
@@ -1088,11 +1081,7 @@ namespace TS_SE_Tool
         //
         private void buttonUserTruckSelectCurrent_Click(object sender, EventArgs e)
         {
-<<<<<<< HEAD
-            comboBoxUserTruckCompanyTrucks.SelectedValue = SiiNunitData.Player.assigned_truck;
-=======
             SelectSavedTruck();
->>>>>>> afbd459757509edaca43c6cee8e7b865a5e812ac
         }
 
         private void buttonUserTruckSwitchCurrent_Click(object sender, EventArgs e)
